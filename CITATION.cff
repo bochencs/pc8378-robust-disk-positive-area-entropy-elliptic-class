@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this proof or repository, please cite it as below."
+title: "A robust disk model for positive area entropy and the elliptic class of symplectic surface maps (PC-8378)"
+type: software
+authors:
+  - family-names: "Chen"
+    given-names: "Bo"
+    affiliation: "University of Hong Kong"
+date-released: "2026-12-26"
+repository-code: "https://github.com/bochencs/pc8378-robust-disk-positive-area-entropy-elliptic-class"

@@ -1,0 +1,3 @@
+Linear boundary and increment tests 352
+Fourth derivative exponent tests 3584
+Angular profiles, elliptic trace variation and rotation labels passed
